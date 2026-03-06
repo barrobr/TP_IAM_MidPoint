@@ -1,0 +1,62 @@
+<resource xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3" xmlns:icfs="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/resource-schema-3" xmlns:org="http://midpoint.evolveum.com/xml/ns/public/common/org-3" xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3" xmlns:ri="http://midpoint.evolveum.com/xml/ns/public/resource/instance-3" xmlns:t="http://prism.evolveum.com/xml/ns/public/types-3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" oid="b719c159-283a-47b3-a1f6-ee09810cf6a4" version="1">
+    <_metadata id="1">
+        <storage>
+            <createTimestamp>2026-03-06T19:59:46.248Z</createTimestamp>
+            <creatorRef oid="00000000-0000-0000-0000-000000000002" relation="org:default" type="c:UserType">
+                <!-- administrator -->
+            </creatorRef>
+            <createChannel>http://midpoint.evolveum.com/xml/ns/public/common/channels-3#objectImport</createChannel>
+        </storage>
+        <process>
+            <requestTimestamp>2026-03-06T19:59:46.258Z</requestTimestamp>
+            <requestorRef oid="00000000-0000-0000-0000-000000000002" relation="org:default" type="c:UserType">
+                <!-- administrator -->
+            </requestorRef>
+        </process>
+    </_metadata>
+    <name>Cible Apache DS</name>
+    <iteration>0</iteration>
+    <iterationToken/>
+    <operationalState>
+        <lastAvailabilityStatus>down</lastAvailabilityStatus>
+        <message>Status set to DOWN because test resource Cible Apache DS failed during connector initialization. Communication error: IO error: org.identityconnectors.framework.common.exceptions.ConnectorIOException(ERR_16057_CANNOT_FIND_CMP_CLASS Cannot find the comparator class: org.apache.directory.api.ldap.model.schema.comparators.DeepTrimToLowerCachingNormalizingComparator)-&gt;org.apache.directory.api.ldap.model.exception.LdapUnwillingToPerformException(ERR_16057_CANNOT_FIND_CMP_CLASS Cannot find the comparator class: org.apache.directory.api.ldap.model.schema.comparators.DeepTrimToLowerCachingNormalizingComparator)-&gt;org.apache.directory.api.ldap.model.exception.LdapSchemaException(ERR_16057_CANNOT_FIND_CMP_CLASS Cannot find the comparator class: org.apache.directory.api.ldap.model.schema.comparators.DeepTrimToLowerCachingNormalizingComparator)</message>
+        <timestamp>2026-03-06T20:01:16.984Z</timestamp>
+        <nodeId>DefaultNode</nodeId>
+    </operationalState>
+    <operationalStateHistory id="2">
+        <lastAvailabilityStatus>down</lastAvailabilityStatus>
+        <message>Status set to DOWN because test resource Cible Apache DS failed during connector initialization. Communication error: IO error: org.identityconnectors.framework.common.exceptions.ConnectorIOException(ERR_16057_CANNOT_FIND_CMP_CLASS Cannot find the comparator class: org.apache.directory.api.ldap.model.schema.comparators.DeepTrimToLowerCachingNormalizingComparator)-&gt;org.apache.directory.api.ldap.model.exception.LdapUnwillingToPerformException(ERR_16057_CANNOT_FIND_CMP_CLASS Cannot find the comparator class: org.apache.directory.api.ldap.model.schema.comparators.DeepTrimToLowerCachingNormalizingComparator)-&gt;org.apache.directory.api.ldap.model.exception.LdapSchemaException(ERR_16057_CANNOT_FIND_CMP_CLASS Cannot find the comparator class: org.apache.directory.api.ldap.model.schema.comparators.DeepTrimToLowerCachingNormalizingComparator)</message>
+        <timestamp>2026-03-06T20:01:16.984Z</timestamp>
+        <nodeId>DefaultNode</nodeId>
+    </operationalStateHistory>
+    <connectorRef oid="ce5ef11b-0136-43f8-a17b-a9fa7c3553b7" relation="org:default" type="c:ConnectorType">
+        <!-- ConnId com.evolveum.polygon.connector.ldap.LdapConnector v3.9.2 -->
+        <filter>
+            <q:equal>
+                <q:path>c:connectorType</q:path>
+                <q:value>com.evolveum.polygon.connector.ldap.LdapConnector</q:value>
+            </q:equal>
+        </filter>
+    </connectorRef>
+    <connectorConfiguration xmlns:icfc="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/connector-schema-3">
+        <icfc:configurationProperties xmlns:cfg="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/bundle/com.evolveum.polygon.connector-ldap/com.evolveum.polygon.connector.ldap.LdapConnector">
+            <cfg:host>mon_ldap</cfg:host>
+            <cfg:port>10389</cfg:port>
+            <cfg:bindDn>uid=admin,ou=system</cfg:bindDn>
+            <cfg:bindPassword>
+                <t:encryptedData>
+                    <t:encryptionMethod>
+                        <t:algorithm xmlns="http://prism.evolveum.com/xml/ns/public/types-3">http://www.w3.org/2001/04/xmlenc#aes256-cbc</t:algorithm>
+                    </t:encryptionMethod>
+                    <t:keyInfo>
+                        <t:keyName>avEv5pCyEMOte+Y/hH1nIPDyKpg=</t:keyName>
+                    </t:keyInfo>
+                    <t:cipherData>
+                        <t:cipherValue>GokpI7JtXW67Z93JaeqiINdY3jVm38zWZ7ZtjGJxwYc=</t:cipherValue>
+                    </t:cipherData>
+                </t:encryptedData>
+            </cfg:bindPassword>
+            <cfg:baseContext>dc=example,dc=com</cfg:baseContext>
+        </icfc:configurationProperties>
+    </connectorConfiguration>
+</resource>
