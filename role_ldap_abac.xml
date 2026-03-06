@@ -1,0 +1,14 @@
+<role oid="role-ldap-abac-001">
+    <name>LDAP User Conditional</name>
+    <description>Attribution automatique si le département est IT [cite: 50]</description>
+    <inducement>
+        <targetRef oid="ressource-ldap-oid" type="ResourceType"/>
+        <condition>
+            <expression>
+                <script>
+                    <code>user.getDepartment() == 'IT'</code> [cite: 50]
+                </script>
+            </expression>
+        </condition>
+    </inducement>
+</role>

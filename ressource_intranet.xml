@@ -1,0 +1,5 @@
+<resource oid="intranet-db-001">
+    <name>Intranet PHP PostgreSQL</name>
+    <connectorType>com.evolveum.polygon.connector.db.table</connectorType>
+    <description>Gestion des permissions dans la table USERS [cite: 69]</description>
+</resource>

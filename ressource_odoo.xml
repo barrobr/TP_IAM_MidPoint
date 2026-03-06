@@ -1,0 +1,5 @@
+<resource oid="odoo-erp-001">
+    <name>Odoo ERP CRM/RH</name>
+    <connectorType>com.evolveum.polygon.connector.odoo</connectorType>
+    <description>Provisioning des utilisateurs vers res.users [cite: 56]</description>
+</resource>
