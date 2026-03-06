@@ -1,0 +1,23 @@
+<resource xmlns="http://midpoint.evolveum.com/xml/ns/public/common/common-3"
+          xmlns:q="http://prism.evolveum.com/xml/ns/public/query-3"
+          xmlns:icfc="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/connector-schema-3"
+          xmlns:c="http://midpoint.evolveum.com/xml/ns/public/common/common-3">
+    <name>Cible Apache DS</name>
+    <connectorRef type="c:ConnectorType">
+        <filter>
+            <q:equal>
+                <q:path>c:connectorType</q:path>
+                <q:value>com.evolveum.polygon.connector.ldap.LdapConnector</q:value>
+            </q:equal>
+        </filter>
+    </connectorRef>
+    <connectorConfiguration>
+        <icfc:configurationProperties xmlns:ext="http://midpoint.evolveum.com/xml/ns/public/connector/icf-1/bundle/com.evolveum.polygon.connector-ldap/com.evolveum.polygon.connector.ldap.LdapConnector">
+            <ext:host>mon_ldap</ext:host>
+            <ext:port>10389</ext:port>
+            <ext:baseContext>dc=example,dc=com</ext:baseContext>
+            <ext:bindDn>uid=admin,ou=system</ext:bindDn>
+            <ext:bindPassword><clearValue>secret</clearValue></ext:bindPassword>
+        </icfc:configurationProperties>
+    </connectorConfiguration>
+</resource>
